@@ -446,6 +446,7 @@ html.show-all .reveal{opacity:1 !important; transform:none !important}
 /* ---------- responsive ---------- */
 @media (max-width:1080px){
   .nav{display:none}
+  .header-actions{margin-inline-start:auto}
   .burger{display:inline-grid}
   .header-cta{display:none}
   .cats{grid-template-columns:repeat(3,1fr)}
