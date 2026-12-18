@@ -1,7 +1,7 @@
 /* لُقمة — Loqma sweets shop
    Design system: cream field, cocoa ink, berry accent, gold hairline.
    Arabic first (RTL), English mirrors it (LTR) through logical properties. */
-html,body{overflow-x:hidden}
+
 :root{
   --cream:#FBF4E8;
   --cream-2:#F4E8D4;
@@ -461,15 +461,14 @@ html.show-all .reveal{opacity:1 !important; transform:none !important}
   .about-cols{grid-template-columns:1fr}
 }
 @media (max-width:720px){
-.header-inner{gap:8px}
-.brand-mark{width:32px; height:32px}
-.brand-name{font-size:1.1rem}
-.brand-sub{display:none}
-.icon-btn{width:36px; height:36px}
-.header-actions{gap:6px}
-.header-cta{padding:8px 12px; font-size:.82rem}
   body{font-size:16px}
-  .header-inner{min-height:66px}
+  .header-inner{min-height:66px; gap:8px}
+  .brand-mark{width:32px; height:32px}
+  .brand-name{font-size:1.1rem}
+  .brand-sub{display:none}
+  .icon-btn{width:36px; height:36px}
+  .header-actions{gap:6px}
+  .header-cta{padding:8px 12px; font-size:.82rem}
   .brand-name{font-size:1.25rem}
   .filter-bar{top:66px}
   .cats{grid-template-columns:repeat(2,1fr); gap:10px}
