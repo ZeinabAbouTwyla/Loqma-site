@@ -448,7 +448,7 @@ html.show-all .reveal{opacity:1 !important; transform:none !important}
   .nav{display:none}
   .header-actions{margin-inline-start:auto}
   .burger{display:inline-grid}
-  .header-cta{display:none}
+  .header-cta{display:inline-flex; padding:9px 16px; font-size:.88rem; margin-inline-start:auto}
   .cats{grid-template-columns:repeat(3,1fr)}
   .best-grid{grid-template-columns:repeat(2,1fr)}
   .best-grid .p-card:first-child{grid-column:span 2; grid-row:auto}
